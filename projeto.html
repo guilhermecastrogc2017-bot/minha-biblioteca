@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Viagens</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2rem;
+        }
+
+        nav {
+            background-color: #006699;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 5px 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffdd57;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+            display: flex;
+            gap: 20px;
+        }
+
+        article {
+            flex: 3;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        article h2 {
+            margin-top: 0;
+            color: #006699;
+        }
+
+        aside {
+            flex: 1;
+            background: #e9f5ff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        aside h3 {
+            margin-top: 0;
+            color: #006699;
+        }
+
+        footer {
+            background-color: #006699;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+            }
+
+            header {
+                padding: 40px 15px;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Explorando o Mundo</h1>
+        <p>Dicas, roteiros e experiências de viagem</p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Destinos</a>
+        <a href="#">Dicas</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <main>
+        <article>
+            <h2>Uma Aventura nas Montanhas</h2>
+            <p>Subir as trilhas de montanha pode ser uma experiência transformadora.
+                O ar puro, o silêncio e a vista panorâmica tornam cada passo recompensador.
+                Recomendo sempre levar água, protetor solar e uma boa câmera para registrar os momentos.</p>
+        </article>
+
+        <aside>
+            <h3>Dicas Rápidas</h3>
+            <ul>
+                <li>Leve apenas o necessário</li>
+                <li>Experimente a comida local</li>
+                <li>Respeite a cultura</li>
+                <li>Faça backup das fotos</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Explorando o Mundo | Feito com ❤ para viajantes</p>
+    </footer>
+</body>
+
+</html>
